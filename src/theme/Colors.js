@@ -1,0 +1,15 @@
+export default {
+    primary: '#1292B4',
+    white: '#FFF',
+    lighter: '#F3F3F3',
+    light: '#DAE1E7',
+    dark: '#444',
+    black: '#000',
+    text: '#515369',
+    title: '#40424f',
+    test: '#fe4c23',
+    test2: '#d8d4d1',
+    test3: '#c5bbb9',
+    test4: '#c5bbb9',
+    time: '#f6ebeb',
+};
